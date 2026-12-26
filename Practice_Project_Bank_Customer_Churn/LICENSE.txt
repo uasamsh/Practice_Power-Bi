@@ -1,0 +1,8 @@
+Copyright (c) 2026 Uzma Ejaz. All rights reserved.
+
+This project, including its code, notebooks, documentation and charts, is
+proprietary. No part of it may be copied, modified, distributed or used for
+any purpose without the written permission of the copyright holder.
+
+The dataset (data/Bank_Customer_Churn_Prediction.csv) is a public dataset and
+remains subject to the terms of its original source.
